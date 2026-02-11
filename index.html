@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trollvatar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Trollvatar</h1>
+        <p class="subtitle">Customize your avatar overlay</p>
+    </header>
+    <main class="app-layout">
+        <section class="preview-section">
+            <canvas id="preview" width="1000" height="1000"></canvas>
+        </section>
+        <section class="controls-section">
+            <div class="drop-zone" id="dropZone">
+                <p>Drop your photo here or click to upload</p>
+                <input type="file" id="fileInput" accept="image/*" hidden>
+            </div>
+            <div class="control-group">
+                <label for="bannerText">Arc Text</label>
+                <input type="text" id="bannerText" value="#OPENTOWORK">
+            </div>
+            <div class="control-group color-row">
+                <div>
+                    <label for="bannerColor">Arc Color</label>
+                    <input type="color" id="bannerColor" value="#4b9429">
+                </div>
+                <div>
+                    <label for="textColor">Text Color</label>
+                    <input type="color" id="textColor" value="#ffffff">
+                </div>
+            </div>
+            <div class="sliders-grid">
+                <div class="control-group slider-with-input">
+                    <label for="textSize">Text Size</label>
+                    <div class="slider-row">
+                        <input type="range" id="textSize" min="16" max="80" value="48">
+                        <input type="number" id="textSizeNum" min="16" max="80" value="48" class="num-input">
+                    </div>
+                </div>
+                <div class="control-group slider-with-input">
+                    <label for="arcWidth">Arc Width</label>
+                    <div class="slider-row">
+                        <input type="range" id="arcWidth" min="5" max="30" value="11">
+                        <input type="number" id="arcWidthNum" min="5" max="30" value="11" class="num-input">
+                    </div>
+                </div>
+                <div class="control-group slider-with-input">
+                    <label for="textOffset">Text Vertical Offset</label>
+                    <div class="slider-row">
+                        <input type="range" id="textOffset" min="-20" max="20" value="7">
+                        <input type="number" id="textOffsetNum" min="-20" max="20" value="7" class="num-input">
+                    </div>
+                </div>
+                <div class="control-group slider-with-input">
+                    <label for="arcPosition">Arc Position</label>
+                    <div class="slider-row">
+                        <input type="range" id="arcPosition" min="0" max="360" value="210">
+                        <input type="number" id="arcPositionNum" min="0" max="360" value="210" class="num-input">
+                    </div>
+                </div>
+                <div class="control-group slider-with-input">
+                    <label for="arcPadding">Arc Padding</label>
+                    <div class="slider-row">
+                        <input type="range" id="arcPadding" min="0" max="100" value="0">
+                        <input type="number" id="arcPaddingNum" min="0" max="100" value="0" class="num-input">
+                    </div>
+                </div>
+                <div class="control-group slider-with-input">
+                    <label for="overlayAlpha">Arc Opacity</label>
+                    <div class="slider-row">
+                        <input type="range" id="overlayAlpha" min="0" max="100" value="85">
+                        <input type="number" id="overlayAlphaNum" min="0" max="100" value="85" class="num-input">
+                    </div>
+                </div>
+            </div>
+            <div class="download-row">
+                <button id="downloadPng" class="download-btn">Download PNG</button>
+                <button id="downloadJpg" class="download-btn download-btn--jpg">Download JPG</button>
+            </div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
